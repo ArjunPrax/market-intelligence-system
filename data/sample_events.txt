@@ -1,0 +1,82 @@
+MARKET INTELLIGENCE DATABASE — MACRO EVENTS & ASSET REACTIONS
+==============================================================
+Source: Curated macro event log for RAG system testing
+Coverage: 2022–2024 | Assets: Equities, Crypto, Commodities, FX, Bonds
+
+==============================================================
+EVENT: Federal Reserve Rate Hike — March 2022
+DATE: March 16, 2022
+==============================================================
+The Federal Reserve raised its benchmark interest rate by 25 basis points (0.25%) on March 16, 2022 — its first rate increase since 2018. Fed Chair Jerome Powell signaled that the committee intended to raise rates at every subsequent meeting in 2022 to combat surging inflation, which had reached 7.9% CPI. The S&P 500 initially rallied 2.2% on the day of the announcement as markets had priced in worse scenarios. The NASDAQ Composite rose 3.8%, with growth and tech stocks rebounding sharply. Bitcoin gained 9.4% over the following 48 hours from $38,200 to $41,800, as the clear guidance from the Fed reduced near-term uncertainty. Gold fell 1.1% from $1,930 to $1,909 per ounce as real yields ticked higher. The 10-year US Treasury yield rose to 2.19%, its highest since 2019.
+
+==============================================================
+EVENT: Federal Reserve Aggressive Rate Hike — June 2022
+DATE: June 15, 2022
+==============================================================
+The Federal Reserve delivered a 75 basis point rate hike on June 15, 2022 — the largest single increase since 1994. This surprised markets, which had expected only 50 basis points. Fed Chair Jerome Powell cited May's CPI print of 8.6% year-over-year as the catalyst for the larger move. The S&P 500 fell 3.4% on the week surrounding the decision, while the NASDAQ fell 4.8% on fears that aggressive tightening would trigger a recession. Bitcoin crashed from $22,500 to $17,600, a decline of 21.8% over seven days, falling below $20,000 for the first time since 2020. Ethereum fell 28% to below $900. Gold declined 1.8% to $1,840 per ounce. The US Dollar Index (DXY) rose to 105.5, a 20-year high. The 10-year Treasury yield briefly touched 3.49%.
+
+==============================================================
+EVENT: Federal Reserve Rate Hikes — Full 2022 Cycle Summary
+DATE: 2022 Full Year
+==============================================================
+The Federal Reserve raised interest rates seven times in 2022, taking the federal funds rate from 0.00–0.25% to 4.25–4.50%. This was the most aggressive tightening cycle since the 1980s Paul Volcker era. The cumulative impact was severe across risk assets. The S&P 500 finished 2022 down 19.4%, its worst year since 2008. The NASDAQ Composite fell 33.1%, its worst performance since 2002. Bitcoin collapsed from $47,000 at year-start to $16,500, a loss of 65%. Ethereum fell from $3,700 to $1,200, a loss of 68%. The Bloomberg US Aggregate Bond Index fell 13%, its worst year on record. Gold fell 0.3% over the full year, showing relative resilience vs other assets. Real estate investment trusts (REITs) fell 24% as rising rates compressed property valuations. The US Dollar Index gained 15%, its strongest year since 1985.
+
+==============================================================
+EVENT: US CPI Inflation Print — June 2022 (40-year High)
+DATE: June 10, 2022
+==============================================================
+The US Bureau of Labor Statistics reported May 2022 CPI at 8.6% year-over-year on June 10, 2022 — the highest reading since December 1981. Core CPI (excluding food and energy) was 6.0%. The report shocked markets that had expected inflation to have peaked. The S&P 500 fell 2.9% on the day, entering bear market territory for the first time since the pandemic. The NASDAQ fell 3.5%. Bitcoin fell 15% over the weekend following the release, dropping from $30,000 to $25,400. Gold initially rose 0.7% as an inflation hedge, then reversed to close down 0.5% as rate hike expectations surged. The 10-year Treasury yield jumped 10 basis points to 3.15%. Energy stocks outperformed; the XLE energy ETF was one of the few sectors that closed positive.
+
+==============================================================
+EVENT: US CPI Shows Disinflation — November 2022
+DATE: November 10, 2022
+==============================================================
+October 2022 CPI came in at 7.7% year-over-year on November 10, 2022 — below the 8.0% consensus forecast and the lowest reading since January 2022. Core CPI was 6.3%, also below expectations. Markets interpreted this as evidence that the Fed's aggressive tightening was working. The S&P 500 surged 5.5%, its best single-day gain since April 2020. The NASDAQ jumped 7.4%. Bitcoin rallied 13% from $16,500 to $18,700 as risk sentiment improved. Gold rose 2.7% to $1,762 per ounce. The US Dollar Index fell 2%, its largest daily drop in years. The 10-year Treasury yield fell from 4.15% to 3.84%. This triggered broad rotation: investors moved from defensive sectors back into growth and technology stocks.
+
+==============================================================
+EVENT: FTX Cryptocurrency Exchange Collapse
+DATE: November 2022 (peak crisis: November 8–11, 2022)
+==============================================================
+FTX, the world's second-largest cryptocurrency exchange run by Sam Bankman-Fried (SBF), collapsed over four days in November 2022 following revelations from CoinDesk that Alameda Research (FTX's affiliated trading firm) had a balance sheet primarily composed of FTT tokens (FTX's own coin). Binance announced it would sell its FTT holdings, triggering a bank run on FTX. FTX froze withdrawals on November 8. Bitcoin fell from $21,000 to $15,600 between November 6–10, a drop of 25.7%. Ethereum crashed from $1,580 to $1,060, down 33%. Solana (SOL) — closely associated with the FTX/Alameda ecosystem — collapsed 60% from $34 to $13. FTT token became nearly worthless, falling 95%. The total cryptocurrency market cap fell from $1.02 trillion to $820 billion in one week. The event triggered contagion across crypto firms including Genesis, BlockFi, and Voyager, which all either froze withdrawals or filed for bankruptcy. Bitcoin would not recover above $20,000 for several months.
+
+==============================================================
+EVENT: Bitcoin Halving — April 2024
+DATE: April 19–20, 2024
+==============================================================
+Bitcoin's fourth "halving" event occurred on April 19–20, 2024, reducing the block reward from 6.25 BTC to 3.125 BTC per block. This occurs every 210,000 blocks (~4 years) and cuts the rate of new Bitcoin supply creation in half. In the 12 months preceding the halving, Bitcoin rose from $27,000 to a pre-halving high of $73,750 (reached March 14, 2024) — a gain of 173%. Immediately around the halving, Bitcoin experienced volatility, selling off 15% from its all-time high to around $60,000. Ethereum rose 82% in the same pre-halving window. Alt-coins significantly outperformed: Solana rose 600%, Avalanche rose 300%, and the broader altcoin market saw speculative inflows. Gold simultaneously hit an all-time high above $2,400/oz — the first time both Bitcoin and Gold hit simultaneous record highs, suggesting macro uncertainty was driving both assets.
+
+==============================================================
+EVENT: Russia Invades Ukraine — Market Impact
+DATE: February 24, 2022
+==============================================================
+Russia launched a full-scale military invasion of Ukraine on February 24, 2022 — the largest conventional war in Europe since World War II. Immediate market reaction was sharp across all asset classes. The S&P 500 initially fell 2.6% at open but staged a dramatic reversal to close UP 1.5% as markets priced in the scenario as already partially known. European equity indices were harder hit; Germany's DAX fell 4% and France's CAC 40 fell 3.8%. Brent crude oil surged 9% to $105 per barrel — Russia supplies approximately 10% of global oil. Natural gas prices in Europe spiked 40% in a single day. Wheat futures surged 5.5% as Ukraine supplies roughly 12% of global wheat. Gold rose 1.8% to $1,974, approaching the psychologically important $2,000 level as investors fled to safety. Bitcoin sold off initially 8% to $34,000, exhibiting risk-off behavior despite being marketed as "digital gold." The Russian Ruble collapsed 8% on the day, and the Moscow Exchange was forced to halt trading.
+
+==============================================================
+EVENT: Energy Crisis and Commodity Supercycle — 2022
+DATE: 2022 Full Year
+==============================================================
+The combination of Russia's Ukraine invasion and post-COVID supply chain disruptions created a commodity supercycle in 2022. Brent crude oil reached $127.98 per barrel on March 8, 2022 — the highest since 2008. US WTI crude also peaked near $130. The energy sector (XLE ETF) was the best-performing S&P 500 sector in 2022, rising 64.2% while the broader index fell 19%. ExxonMobil and Chevron both rose over 50%. Natural gas prices in Europe rose 400% year-over-year at their peak. Wheat hit a 14-year high. Copper fell 14% as recession fears offset supply constraints. Aluminum fell 12%. Gold initially rose to an all-time high near $2,070 in March 2022 before retreating to close the year flat at approximately $1,820, struggling as the strong dollar and rising real yields reduced gold's appeal.
+
+==============================================================
+EVENT: Federal Reserve Pivot Signals — November/December 2023
+DATE: November–December 2023
+==============================================================
+Federal Reserve Chair Jerome Powell signaled on November 1, 2023 that the Fed's rate-hiking cycle had likely peaked, and the December 2023 FOMC meeting's "dot plot" suggested three rate cuts in 2024. This marked the most significant policy pivot since 2020. The S&P 500 surged 8.9% in November 2023, its best month since July 2022. The NASDAQ rose 10.7% in November. Bitcoin surged from $34,000 to $44,000 in November, a 29% gain, on the combined catalyst of the Fed pivot and anticipation of a spot Bitcoin ETF approval. Ethereum rose 15% in November to $2,100. Gold rallied strongly, gaining 3.5% in November to $2,040 and briefly exceeding $2,100 — approaching all-time highs. The 10-year Treasury yield fell from 5.0% to 4.2%, its sharpest monthly decline in years. Small-cap stocks (Russell 2000) surged 9% as lower rates benefit smaller, more leveraged companies.
+
+==============================================================
+EVENT: Spot Bitcoin ETF Approval — January 2024
+DATE: January 10, 2024
+==============================================================
+The US Securities and Exchange Commission (SEC) approved 11 spot Bitcoin Exchange-Traded Funds (ETFs) on January 10, 2024, including products from BlackRock (iShares Bitcoin Trust), Fidelity, Invesco, and others. This was a landmark event after more than 10 years of industry lobbying. On the day of approval, Bitcoin initially surged to $49,000 before pulling back to $45,500 — a "sell the news" reaction after the multi-month run-up in anticipation. Total ETF inflows in the first week exceeded $4 billion. By March 2024, the iShares Bitcoin Trust (IBIT) became one of the fastest-growing ETFs in history with over $10 billion in assets in its first two months. Gold ETF outflows accelerated as institutional capital that might have gone to gold was channeled into Bitcoin ETFs. Ethereum rose 10% on the week in anticipation of a future Ethereum spot ETF.
+
+==============================================================
+EVENT: Silicon Valley Bank Collapse — March 2023
+DATE: March 10, 2023
+==============================================================
+Silicon Valley Bank (SVB), the 16th largest US bank and the primary banking partner of the technology startup ecosystem, collapsed on March 10, 2023 — the second-largest bank failure in US history after Washington Mutual in 2008. SVB had invested heavily in long-duration US Treasury bonds during 2020–2021 when rates were near zero. As the Fed raised rates aggressively in 2022, these bond values fell sharply, creating unrealized losses of $15 billion on SVB's $120 billion bond portfolio. A bank run ensued after SVB disclosed the losses. The FDIC seized SVB on March 10. Bank stocks crashed broadly: the KBW Bank Index fell 12% on March 13. Regional banks were worst hit: First Republic Bank fell 62%, Western Alliance fell 47%, PacWest fell 38%. Bitcoin initially fell 10% to $19,600 on systemic fear, then dramatically reversed — rising 28% to $25,000 within two weeks as investors bet the Fed would slow rate hikes. Gold surged 2% on the safe-haven bid. The 10-year Treasury yield fell 50 basis points in 5 days as investors fled to safety and priced in a more dovish Fed.
+
+==============================================================
+EVENT: AI Boom and NVIDIA Earnings Surge — 2023
+DATE: May 24, 2023 (key catalyst)
+==============================================================
+NVIDIA reported Q1 FY2024 earnings on May 24, 2023, with revenue guidance of $11 billion for Q2 — more than double analyst expectations of $7.2 billion. The company attributed the surge to explosive demand for its H100 GPU chips for training AI models, driven by the ChatGPT/large language model boom. NVIDIA stock (NVDA) surged 24% on May 25, adding $184 billion in market cap in a single day — the largest single-day market cap gain in stock market history at that time. The S&P 500 gained 0.9% on NVDA's halo effect. Other AI-adjacent stocks surged: AMD rose 11%, Marvell Technology rose 32%, Palantir rose 7%. Bitcoin rose 6% to $28,000 as the AI narrative drove broader technology enthusiasm. The NASDAQ Composite gained 1.7%. This event marked the decisive acceleration of what became known as the "Magnificent 7" rally, with AI-exposed technology companies outperforming dramatically for the rest of 2023.

@@ -1,0 +1,24 @@
+# =============================================================================
+# requirements.txt — Python Package Dependencies
+# =============================================================================
+# Install everything: pip install -r requirements.txt
+# Recommended: create a virtual environment first:
+#   python -m venv venv && source venv/bin/activate  (Mac/Linux)
+#   python -m venv venv && venv\Scripts\activate     (Windows)
+# =============================================================================
+
+# OpenAI SDK — for embeddings (text-embedding-3-small) and chat (gpt-4o-mini)
+openai>=1.30.0
+
+# Pinecone client — for vector storage and similarity search
+# Note: the package name is "pinecone" (not "pinecone-client") for v3+
+pinecone>=3.2.0
+
+# Pydantic v2 — for data validation and structured models
+pydantic>=2.0.0
+
+# python-dotenv — loads .env file into os.environ at runtime
+python-dotenv>=1.0.0
+
+# Streamlit — builds the web UI with pure Python
+streamlit>=1.35.0
